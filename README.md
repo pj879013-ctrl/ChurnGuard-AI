@@ -4,7 +4,7 @@ An AI-powered Customer Churn Prediction application built using Python, Machine 
 
 ## 🚀 Live Demo
 
-**Try the application:** [Open ChurnGuard AI](YOUR_STREAMLIT_APP_URL)
+**Try the application:** [Open ChurnGuard AI](https://churnguard-ai-k3jxdezgnep7earvd2g9ty.streamlit.app/)
 
 ## 📌 Project Overview
 
